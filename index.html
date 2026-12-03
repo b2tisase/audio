@@ -1,3 +1,6 @@
+
+
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -128,6 +131,7 @@
       border: 1px solid var(--card-border);
       border-radius: 12px;
       box-shadow: 0 4px 12px rgba(15, 23, 42, 0.04);
+      height: 560px;
       display: flex;
       flex-direction: column;
       overflow: hidden;
@@ -151,6 +155,21 @@
       display: flex;
       flex-direction: column;
       flex: 1;
+      min-height: 0;
+    }
+    .edu-card .card-body-scroll {
+      flex: 1;
+      overflow-y: auto;
+      padding-right: 6px;
+      scrollbar-width: thin;
+      scrollbar-color: #cbd5e1 transparent;
+    }
+    .edu-card .card-body-scroll::-webkit-scrollbar {
+      width: 6px;
+    }
+    .edu-card .card-body-scroll::-webkit-scrollbar-thumb {
+      background-color: #cbd5e1;
+      border-radius: 3px;
     }
     .edu-card .card-title {
       font-size: 1.15rem;
@@ -182,11 +201,6 @@
       line-height: 1.55;
       color: #334155;
       margin: 0 0 10px;
-    }
-    .edu-card .card-footer {
-      margin-top: auto;
-      padding-top: 12px;
-      border-top: 1px solid #f1f5f9;
     }
 
     /* Textbook Section Styling */
@@ -415,6 +429,9 @@
       .edu-section {
         padding: 24px 16px;
       }
+      .edu-card {
+        height: auto !important;
+      }
     }
   </style>
 </head>
@@ -435,7 +452,6 @@
         <a href="#microphones">Microphones</a>
         <a href="#careers">Careers</a>
         <a href="#loudness">Loudness</a>
-        <a href="#contact">Contact</a>
       </nav>
     </div>
   </header>
@@ -476,6 +492,7 @@
             <h3 class="card-title">Audio</h3>
             <p class="card-sub">Clean audio during an interview</p>
             
+            <div class="card-body-scroll">
             <img class="thumb-img"
                  src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhq-meh_bawcAbRSPMvIfMg5RrdJ8OpnukMVuX2xugQa1emHSP6Tp_hysJqu6OY9KhZdX6ZjJHc_g90jASGkyXXAKlAZjX6IE5GquoSdoMtlW-kY7OdpeXd7hAXhlUjz9TOEwFvTSPgD-rivLPqQyO1aB8aIKeQH-6lNFCqD68utGNNUrd1VD1V68JXIE0/s1200/1.PNG"
                  alt="Lavaliere Placement Demonstration"
@@ -497,10 +514,6 @@
               The other way to get good interview voice recording is a shotgun or boom mic. These often require an additional crew member to hold and adjust the position of the mic, usually at the end of a boom extension pole.
             </p>
 
-            <div class="card-footer">
-              <a href="#" target="_blank" class="link-pill" style="width:100%; justify-content:center;">
-                <i class="fa fa-th"></i> View Our Works
-              </a>
             </div>
           </div>
         </article>
@@ -514,6 +527,7 @@
             <h3 class="card-title">Mic Check</h3>
             <p class="card-sub">Sounds Coming From the Mic</p>
 
+            <div class="card-body-scroll">
             <img class="thumb-img"
                  src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhM7x2YDbqYZGYR-zxQIvBBmyhZleMvMBGMj1uOFBHGLJionIyP-uLUlW6dso9HrVuS_azeyhrEo3u2g8vukqnsuFcyp27S3-aCr504qsFsyrOGHfWEAzocCcDwrr6KMd1bHVFGJatSQR9N6_rcEdHzVJJmKb4qRZCnMNfSx18svw__3SfVsnqqjX_7s24/s1200/2.PNG"
                  alt="Directional Mic Check"
@@ -536,11 +550,6 @@
               Audio monitoring demo:
               <a href="https://www.youtube.com/watch?v=VQV3lkiNaD" target="_blank" class="inline-link">Watch this video</a>
             </p>
-
-            <div class="card-footer">
-              <a href="https://www.youtube.com/watch?v=YI_3MwwQUDw" target="_blank" class="link-pill" style="width:100%; justify-content:center;">
-                <i class="fa fa-play-circle"></i> Lav Placement Video
-              </a>
             </div>
           </div>
         </article>
@@ -554,6 +563,7 @@
             <h3 class="card-title">Setting Audio</h3>
             <p class="card-sub">Canon SL3 DSLR</p>
 
+            <div class="card-body-scroll">
             <img class="thumb-img"
                  src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiCNn-zZ2ahb6PoCrwoJsyzN7gqf1mlxsC8kq9B4B0ZdlqvwnRwDWQnRJVGXZnoC8HQsCDi0NUT-ArTcduz4faB1p1gk6P4-_AGaecYUV1VtzP4lY0MpE-O9vDFuCNbe4zY6uVsy7F-mzy3Ei-A1TqVVp9DRaiopWOZBWZH_2x5qmm8pmlXE7KfisF2MT8/s1200/3.PNG"
                  alt="Canon Audio Menu Setup"
@@ -568,11 +578,6 @@
               <li><strong>[Attenuator]:</strong> Automatically suppresses sound distortion caused by loud noises. Even if [Sound rec.] is set to [Auto] or [Manual] for shooting, sound distortion may still result if there is a very loud sound. In such a case, setting it to [Enable] is recommended.</li>
               <li>If you use the Wi-Fi (wireless communication) function with an external microphone, the sound noise may be recorded. During sound recording, using the wireless communication function is not recommended.</li>
             </ul>
-
-            <div class="card-footer">
-              <a href="#loudness" class="link-pill" style="width:100%; justify-content:center;">
-                <i class="fa fa-sliders"></i> Go to Metering Details
-              </a>
             </div>
           </div>
         </article>
@@ -586,6 +591,7 @@
             <h3 class="card-title">The Camera's Handle</h3>
             <p class="card-sub">Hardware & XLR Controls</p>
 
+            <div class="card-body-scroll">
             <img class="thumb-img"
                  src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEguPn0zYDkuOvmkk462C2H6LXOlJOILjYTzwo0nVmsSF_lQDO9zVT0CsIT2zvs2ERe0CZ8yFxiSNu2Z671AeiLqzOKSKXaVDCllYuG4fI6l2xNVXVDeIsxSc5gJU-jlEjtEhIKNAzFDKMcb_vaXtxo2nKddPw5hAiXt8KrKPkqj-Xzw7TuubgJ9rMQ5irA/s1200/4.PNG"
                  alt="Handle Controls"
@@ -606,11 +612,6 @@
             <p>
               For using our wired lavaliere microphones, we will plug it into INPUT1 via an XLR cable, and set INPUT1 to MIC level. We will discuss the other inputs next week. Since we are only using one external mic, we will not worry about the INPUT2 settings.
             </p>
-
-            <div class="card-footer">
-              <a href="#mixer" class="link-pill" style="width:100%; justify-content:center;">
-                <i class="fa fa-plug"></i> Explore XLR Connectivity
-              </a>
             </div>
           </div>
         </article>
@@ -1778,28 +1779,6 @@
         <li><strong>I (Integrated):</strong> Program loudness averaged over the entire song or broadcast.</li>
         <li><strong>LU Range:</strong> Dynamic spread of the audio over 60 seconds (lower numbers mean compressed/less dynamics; higher numbers mean wide expressive dynamic range).</li>
       </ul>
-    </section>
-
-    <!-- SECTION: CONTACT -->
-    <section id="contact" class="edu-section w3-center">
-      <h2 class="section-header" style="border-bottom:none; margin-bottom: 8px;">Contact Bitew Studio Lab</h2>
-      <p class="w3-text-grey" style="max-width: 600px; margin: 0 auto 20px;">
-        Feel free to message us! We are here to discuss your ideas, provide design feedback, and help bring creative audio projects to life.
-      </p>
-
-      <div style="margin: 24px 0;">
-        <p style="font-size:1.15rem; font-weight:500;">
-
-       <!--   <i class="fa fa-phone fa-fw w3-text-blue" style="font-size:1.3rem;"></i>
-
-          <a href="tel:+16502298641" class="inline-link" style="text-decoration:none;">+1 (650) 229-8641</a> </p>
-          
-        <p>Palo Alto, CA</p> -->
-        
-        <a href="#" target="_blank" class="w3-btn w3-black w3-round-large w3-padding-large">
-          <i class="fa fa-envelope w3-margin-right"></i> SEND MESSAGE
-        </a>
-      </div>
     </section>
 
   </main>
